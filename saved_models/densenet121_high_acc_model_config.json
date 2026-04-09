@@ -1,0 +1,10 @@
+{
+  "augmentation_mode": "balanced",
+  "strong_augmentation": false,
+  "head_dropout1": 0.48,
+  "head_dropout2": 0.38,
+  "dense_l2": 0.00015,
+  "use_focal_loss": true,
+  "label_smoothing": 0.04,
+  "dense_units": 256
+}
